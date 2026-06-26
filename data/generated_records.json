@@ -1,0 +1,1002 @@
+[
+    {
+        "id": 1,
+        "first_name": "Дмитрий",
+        "last_name": "Смирнов",
+        "email": "dmitriy.smirnov@example.com",
+        "phone": "+7-976-274-31-10",
+        "city": "Казань",
+        "address": "г. Казань, ул. Победы, д. 34, кв. 114",
+        "registration_date": "2026-01-17"
+    },
+    {
+        "id": 2,
+        "first_name": "Сергей",
+        "last_name": "Смирнов",
+        "email": "sergey.smirnov@test.ru",
+        "phone": "+7-998-969-30-80",
+        "city": "Казань",
+        "address": "г. Казань, ул. Гагарина, д. 71, кв. 197",
+        "registration_date": "2025-06-29"
+    },
+    {
+        "id": 3,
+        "first_name": "Иван",
+        "last_name": "Смирнова",
+        "email": "ivan.smirnova@test.ru",
+        "phone": "+7-953-830-36-57",
+        "city": "Москва",
+        "address": "г. Москва, ул. Гагарина, д. 108, кв. 149",
+        "registration_date": "2024-07-23"
+    },
+    {
+        "id": 4,
+        "first_name": "Мария",
+        "last_name": "Петрова",
+        "email": "mariya.petrova@mail.ru",
+        "phone": "+7-949-656-27-60",
+        "city": "Москва",
+        "address": "г. Москва, ул. Победы, д. 76, кв. 60",
+        "registration_date": "2025-03-07"
+    },
+    {
+        "id": 5,
+        "first_name": "Екатерина",
+        "last_name": "Петрова",
+        "email": "ekaterina.petrova@mail.ru",
+        "phone": "+7-914-298-70-56",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Советская, д. 89, кв. 289",
+        "registration_date": "2024-04-16"
+    },
+    {
+        "id": 6,
+        "first_name": "Мария",
+        "last_name": "Кузнецов",
+        "email": "mariya.kuznecov@yandex.ru",
+        "phone": "+7-904-118-95-25",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Гагарина, д. 62, кв. 282",
+        "registration_date": "2025-08-13"
+    },
+    {
+        "id": 7,
+        "first_name": "Дмитрий",
+        "last_name": "Кузнецов",
+        "email": "dmitriy.kuznecov@example.com",
+        "phone": "+7-991-496-30-70",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Победы, д. 126, кв. 234",
+        "registration_date": "2023-12-01"
+    },
+    {
+        "id": 8,
+        "first_name": "Алексей",
+        "last_name": "Петров",
+        "email": "aleksey.petrov@mail.ru",
+        "phone": "+7-988-281-56-58",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Пушкина, д. 77, кв. 197",
+        "registration_date": "2025-08-13"
+    },
+    {
+        "id": 9,
+        "first_name": "Екатерина",
+        "last_name": "Сидорова",
+        "email": "ekaterina.sidorova@yandex.ru",
+        "phone": "+7-943-445-75-67",
+        "city": "Казань",
+        "address": "г. Казань, ул. Победы, д. 28, кв. 258",
+        "registration_date": "2024-11-24"
+    },
+    {
+        "id": 10,
+        "first_name": "Анна",
+        "last_name": "Сидоров",
+        "email": "anna.sidorov@mail.ru",
+        "phone": "+7-976-283-87-34",
+        "city": "Москва",
+        "address": "г. Москва, ул. Пушкина, д. 86, кв. 141",
+        "registration_date": "2024-09-08"
+    },
+    {
+        "id": 11,
+        "first_name": "Наталья",
+        "last_name": "Иванов",
+        "email": "natalya.ivanov@test.ru",
+        "phone": "+7-982-623-70-29",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Гагарина, д. 106, кв. 192",
+        "registration_date": "2025-08-21"
+    },
+    {
+        "id": 12,
+        "first_name": "Мария",
+        "last_name": "Кузнецова",
+        "email": "mariya.kuznecova@yandex.ru",
+        "phone": "+7-927-719-42-71",
+        "city": "Казань",
+        "address": "г. Казань, ул. Мира, д. 97, кв. 110",
+        "registration_date": "2025-05-11"
+    },
+    {
+        "id": 13,
+        "first_name": "Анна",
+        "last_name": "Сидорова",
+        "email": "anna.sidorova@example.com",
+        "phone": "+7-930-936-21-77",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Мира, д. 89, кв. 266",
+        "registration_date": "2024-09-17"
+    },
+    {
+        "id": 14,
+        "first_name": "Анна",
+        "last_name": "Кузнецова",
+        "email": "anna.kuznecova@mail.ru",
+        "phone": "+7-939-305-82-49",
+        "city": "Москва",
+        "address": "г. Москва, ул. Пушкина, д. 11, кв. 250",
+        "registration_date": "2023-10-11"
+    },
+    {
+        "id": 15,
+        "first_name": "Иван",
+        "last_name": "Смирнов",
+        "email": "ivan.smirnov@mail.ru",
+        "phone": "+7-995-742-38-27",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Ленина, д. 18, кв. 298",
+        "registration_date": "2026-06-15"
+    },
+    {
+        "id": 16,
+        "first_name": "Иван",
+        "last_name": "Кузнецова",
+        "email": "ivan.kuznecova@test.ru",
+        "phone": "+7-912-867-81-67",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Ленина, д. 120, кв. 38",
+        "registration_date": "2024-09-14"
+    },
+    {
+        "id": 17,
+        "first_name": "Сергей",
+        "last_name": "Иванов",
+        "email": "sergey.ivanov@mail.ru",
+        "phone": "+7-982-968-96-87",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Гагарина, д. 92, кв. 180",
+        "registration_date": "2024-08-21"
+    },
+    {
+        "id": 18,
+        "first_name": "Мария",
+        "last_name": "Сидорова",
+        "email": "mariya.sidorova@yandex.ru",
+        "phone": "+7-982-554-57-89",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Мира, д. 94, кв. 42",
+        "registration_date": "2025-06-10"
+    },
+    {
+        "id": 19,
+        "first_name": "Ольга",
+        "last_name": "Сидоров",
+        "email": "olga.sidorov@example.com",
+        "phone": "+7-931-548-68-17",
+        "city": "Казань",
+        "address": "г. Казань, ул. Советская, д. 90, кв. 123",
+        "registration_date": "2026-04-03"
+    },
+    {
+        "id": 20,
+        "first_name": "Сергей",
+        "last_name": "Кузнецов",
+        "email": "sergey.kuznecov@test.ru",
+        "phone": "+7-969-634-18-14",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Мира, д. 117, кв. 191",
+        "registration_date": "2023-10-19"
+    },
+    {
+        "id": 21,
+        "first_name": "Ольга",
+        "last_name": "Петров",
+        "email": "olga.petrov@mail.ru",
+        "phone": "+7-972-590-21-25",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Советская, д. 103, кв. 250",
+        "registration_date": "2025-11-09"
+    },
+    {
+        "id": 22,
+        "first_name": "Наталья",
+        "last_name": "Петрова",
+        "email": "natalya.petrova@test.ru",
+        "phone": "+7-964-391-28-27",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Ленина, д. 100, кв. 117",
+        "registration_date": "2024-11-23"
+    },
+    {
+        "id": 23,
+        "first_name": "Екатерина",
+        "last_name": "Сидорова",
+        "email": "ekaterina.sidorova@mail.ru",
+        "phone": "+7-965-799-32-91",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Ленина, д. 54, кв. 201",
+        "registration_date": "2025-04-23"
+    },
+    {
+        "id": 24,
+        "first_name": "Ольга",
+        "last_name": "Сидоров",
+        "email": "olga.sidorov1@example.com",
+        "phone": "+7-931-130-73-38",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Пушкина, д. 71, кв. 67",
+        "registration_date": "2025-02-12"
+    },
+    {
+        "id": 25,
+        "first_name": "Дмитрий",
+        "last_name": "Петрова",
+        "email": "dmitriy.petrova@mail.ru",
+        "phone": "+7-922-632-20-23",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Пушкина, д. 93, кв. 193",
+        "registration_date": "2023-09-07"
+    },
+    {
+        "id": 26,
+        "first_name": "Иван",
+        "last_name": "Кузнецов",
+        "email": "ivan.kuznecov@yandex.ru",
+        "phone": "+7-990-328-75-24",
+        "city": "Казань",
+        "address": "г. Казань, ул. Победы, д. 10, кв. 286",
+        "registration_date": "2026-06-13"
+    },
+    {
+        "id": 27,
+        "first_name": "Иван",
+        "last_name": "Иванова",
+        "email": "ivan.ivanova@test.ru",
+        "phone": "+7-911-484-12-84",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Советская, д. 119, кв. 109",
+        "registration_date": "2025-04-14"
+    },
+    {
+        "id": 28,
+        "first_name": "Дмитрий",
+        "last_name": "Сидорова",
+        "email": "dmitriy.sidorova@mail.ru",
+        "phone": "+7-907-223-31-79",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Советская, д. 128, кв. 127",
+        "registration_date": "2024-09-19"
+    },
+    {
+        "id": 29,
+        "first_name": "Мария",
+        "last_name": "Кузнецова",
+        "email": "mariya.kuznecova1@yandex.ru",
+        "phone": "+7-986-865-65-46",
+        "city": "Москва",
+        "address": "г. Москва, ул. Гагарина, д. 39, кв. 108",
+        "registration_date": "2023-07-12"
+    },
+    {
+        "id": 30,
+        "first_name": "Сергей",
+        "last_name": "Иванова",
+        "email": "sergey.ivanova@yandex.ru",
+        "phone": "+7-961-267-74-68",
+        "city": "Москва",
+        "address": "г. Москва, ул. Мира, д. 4, кв. 26",
+        "registration_date": "2026-04-30"
+    },
+    {
+        "id": 31,
+        "first_name": "Сергей",
+        "last_name": "Петрова",
+        "email": "sergey.petrova@example.com",
+        "phone": "+7-911-287-60-14",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Мира, д. 15, кв. 294",
+        "registration_date": "2025-03-07"
+    },
+    {
+        "id": 32,
+        "first_name": "Пётр",
+        "last_name": "Сидорова",
+        "email": "petr.sidorova@example.com",
+        "phone": "+7-916-248-88-74",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Гагарина, д. 61, кв. 177",
+        "registration_date": "2026-02-26"
+    },
+    {
+        "id": 33,
+        "first_name": "Наталья",
+        "last_name": "Смирнова",
+        "email": "natalya.smirnova@test.ru",
+        "phone": "+7-915-237-56-82",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Мира, д. 137, кв. 12",
+        "registration_date": "2023-12-13"
+    },
+    {
+        "id": 34,
+        "first_name": "Ольга",
+        "last_name": "Кузнецов",
+        "email": "olga.kuznecov@test.ru",
+        "phone": "+7-983-100-31-75",
+        "city": "Москва",
+        "address": "г. Москва, ул. Мира, д. 66, кв. 135",
+        "registration_date": "2025-06-18"
+    },
+    {
+        "id": 35,
+        "first_name": "Наталья",
+        "last_name": "Петрова",
+        "email": "natalya.petrova@yandex.ru",
+        "phone": "+7-999-218-24-97",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Пушкина, д. 142, кв. 215",
+        "registration_date": "2024-06-23"
+    },
+    {
+        "id": 36,
+        "first_name": "Сергей",
+        "last_name": "Иванов",
+        "email": "sergey.ivanov1@mail.ru",
+        "phone": "+7-928-952-88-28",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Мира, д. 83, кв. 105",
+        "registration_date": "2023-10-20"
+    },
+    {
+        "id": 37,
+        "first_name": "Сергей",
+        "last_name": "Петров",
+        "email": "sergey.petrov@yandex.ru",
+        "phone": "+7-978-966-31-85",
+        "city": "Казань",
+        "address": "г. Казань, ул. Пушкина, д. 26, кв. 292",
+        "registration_date": "2024-11-03"
+    },
+    {
+        "id": 38,
+        "first_name": "Наталья",
+        "last_name": "Иванов",
+        "email": "natalya.ivanov1@test.ru",
+        "phone": "+7-974-678-65-19",
+        "city": "Москва",
+        "address": "г. Москва, ул. Ленина, д. 25, кв. 205",
+        "registration_date": "2023-08-06"
+    },
+    {
+        "id": 39,
+        "first_name": "Дмитрий",
+        "last_name": "Петрова",
+        "email": "dmitriy.petrova1@mail.ru",
+        "phone": "+7-971-523-35-67",
+        "city": "Казань",
+        "address": "г. Казань, ул. Советская, д. 106, кв. 153",
+        "registration_date": "2024-03-08"
+    },
+    {
+        "id": 40,
+        "first_name": "Пётр",
+        "last_name": "Кузнецов",
+        "email": "petr.kuznecov@mail.ru",
+        "phone": "+7-977-789-31-77",
+        "city": "Казань",
+        "address": "г. Казань, ул. Советская, д. 11, кв. 7",
+        "registration_date": "2024-05-08"
+    },
+    {
+        "id": 41,
+        "first_name": "Ольга",
+        "last_name": "Петрова",
+        "email": "olga.petrova@mail.ru",
+        "phone": "+7-907-520-62-40",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Победы, д. 65, кв. 3",
+        "registration_date": "2024-08-07"
+    },
+    {
+        "id": 42,
+        "first_name": "Алексей",
+        "last_name": "Иванов",
+        "email": "aleksey.ivanov@test.ru",
+        "phone": "+7-996-792-67-38",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Пушкина, д. 86, кв. 196",
+        "registration_date": "2026-06-24"
+    },
+    {
+        "id": 43,
+        "first_name": "Екатерина",
+        "last_name": "Петрова",
+        "email": "ekaterina.petrova@yandex.ru",
+        "phone": "+7-962-456-75-75",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Победы, д. 36, кв. 107",
+        "registration_date": "2024-12-26"
+    },
+    {
+        "id": 44,
+        "first_name": "Алексей",
+        "last_name": "Смирнова",
+        "email": "aleksey.smirnova@yandex.ru",
+        "phone": "+7-908-921-66-75",
+        "city": "Казань",
+        "address": "г. Казань, ул. Гагарина, д. 3, кв. 7",
+        "registration_date": "2025-10-30"
+    },
+    {
+        "id": 45,
+        "first_name": "Дмитрий",
+        "last_name": "Петров",
+        "email": "dmitriy.petrov@test.ru",
+        "phone": "+7-985-341-41-52",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Ленина, д. 78, кв. 58",
+        "registration_date": "2023-11-12"
+    },
+    {
+        "id": 46,
+        "first_name": "Дмитрий",
+        "last_name": "Иванов",
+        "email": "dmitriy.ivanov@example.com",
+        "phone": "+7-996-132-99-16",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Советская, д. 147, кв. 28",
+        "registration_date": "2023-11-07"
+    },
+    {
+        "id": 47,
+        "first_name": "Дмитрий",
+        "last_name": "Иванова",
+        "email": "dmitriy.ivanova@yandex.ru",
+        "phone": "+7-902-362-15-28",
+        "city": "Казань",
+        "address": "г. Казань, ул. Мира, д. 47, кв. 130",
+        "registration_date": "2025-11-08"
+    },
+    {
+        "id": 48,
+        "first_name": "Екатерина",
+        "last_name": "Смирнов",
+        "email": "ekaterina.smirnov@yandex.ru",
+        "phone": "+7-907-402-99-63",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Пушкина, д. 84, кв. 137",
+        "registration_date": "2025-09-11"
+    },
+    {
+        "id": 49,
+        "first_name": "Алексей",
+        "last_name": "Сидоров",
+        "email": "aleksey.sidorov@example.com",
+        "phone": "+7-970-821-48-24",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Гагарина, д. 141, кв. 106",
+        "registration_date": "2024-09-17"
+    },
+    {
+        "id": 50,
+        "first_name": "Анна",
+        "last_name": "Сидорова",
+        "email": "anna.sidorova@mail.ru",
+        "phone": "+7-908-226-27-36",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Пушкина, д. 66, кв. 185",
+        "registration_date": "2025-02-28"
+    },
+    {
+        "id": 51,
+        "first_name": "Сергей",
+        "last_name": "Иванов",
+        "email": "sergey.ivanov2@mail.ru",
+        "phone": "+7-917-849-15-77",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Гагарина, д. 55, кв. 198",
+        "registration_date": "2025-07-16"
+    },
+    {
+        "id": 52,
+        "first_name": "Наталья",
+        "last_name": "Кузнецова",
+        "email": "natalya.kuznecova@test.ru",
+        "phone": "+7-939-582-44-46",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Гагарина, д. 113, кв. 99",
+        "registration_date": "2025-11-05"
+    },
+    {
+        "id": 53,
+        "first_name": "Наталья",
+        "last_name": "Петров",
+        "email": "natalya.petrov@yandex.ru",
+        "phone": "+7-953-739-99-16",
+        "city": "Казань",
+        "address": "г. Казань, ул. Гагарина, д. 45, кв. 200",
+        "registration_date": "2024-09-03"
+    },
+    {
+        "id": 54,
+        "first_name": "Сергей",
+        "last_name": "Смирнов",
+        "email": "sergey.smirnov@yandex.ru",
+        "phone": "+7-919-709-71-66",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Мира, д. 149, кв. 253",
+        "registration_date": "2025-03-17"
+    },
+    {
+        "id": 55,
+        "first_name": "Пётр",
+        "last_name": "Иванова",
+        "email": "petr.ivanova@mail.ru",
+        "phone": "+7-919-708-89-84",
+        "city": "Казань",
+        "address": "г. Казань, ул. Гагарина, д. 105, кв. 33",
+        "registration_date": "2023-11-06"
+    },
+    {
+        "id": 56,
+        "first_name": "Екатерина",
+        "last_name": "Иванов",
+        "email": "ekaterina.ivanov@test.ru",
+        "phone": "+7-910-793-18-16",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Пушкина, д. 83, кв. 212",
+        "registration_date": "2024-05-31"
+    },
+    {
+        "id": 57,
+        "first_name": "Иван",
+        "last_name": "Иванова",
+        "email": "ivan.ivanova1@test.ru",
+        "phone": "+7-974-281-57-73",
+        "city": "Москва",
+        "address": "г. Москва, ул. Пушкина, д. 59, кв. 151",
+        "registration_date": "2025-06-17"
+    },
+    {
+        "id": 58,
+        "first_name": "Сергей",
+        "last_name": "Петров",
+        "email": "sergey.petrov@example.com",
+        "phone": "+7-960-970-96-11",
+        "city": "Казань",
+        "address": "г. Казань, ул. Гагарина, д. 9, кв. 80",
+        "registration_date": "2025-06-25"
+    },
+    {
+        "id": 59,
+        "first_name": "Пётр",
+        "last_name": "Смирнов",
+        "email": "petr.smirnov@example.com",
+        "phone": "+7-989-888-81-15",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Пушкина, д. 28, кв. 251",
+        "registration_date": "2024-11-28"
+    },
+    {
+        "id": 60,
+        "first_name": "Алексей",
+        "last_name": "Смирнова",
+        "email": "aleksey.smirnova@test.ru",
+        "phone": "+7-999-906-69-67",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Советская, д. 51, кв. 206",
+        "registration_date": "2025-09-18"
+    },
+    {
+        "id": 61,
+        "first_name": "Наталья",
+        "last_name": "Петров",
+        "email": "natalya.petrov@mail.ru",
+        "phone": "+7-900-740-55-80",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Гагарина, д. 18, кв. 6",
+        "registration_date": "2025-09-01"
+    },
+    {
+        "id": 62,
+        "first_name": "Екатерина",
+        "last_name": "Петров",
+        "email": "ekaterina.petrov@example.com",
+        "phone": "+7-940-687-36-13",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Пушкина, д. 55, кв. 26",
+        "registration_date": "2025-02-22"
+    },
+    {
+        "id": 63,
+        "first_name": "Дмитрий",
+        "last_name": "Сидорова",
+        "email": "dmitriy.sidorova@example.com",
+        "phone": "+7-941-760-64-31",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Советская, д. 99, кв. 122",
+        "registration_date": "2025-12-31"
+    },
+    {
+        "id": 64,
+        "first_name": "Мария",
+        "last_name": "Смирнова",
+        "email": "mariya.smirnova@yandex.ru",
+        "phone": "+7-943-848-41-90",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Советская, д. 112, кв. 80",
+        "registration_date": "2024-05-18"
+    },
+    {
+        "id": 65,
+        "first_name": "Алексей",
+        "last_name": "Петрова",
+        "email": "aleksey.petrova@mail.ru",
+        "phone": "+7-963-239-84-32",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Гагарина, д. 56, кв. 300",
+        "registration_date": "2023-11-28"
+    },
+    {
+        "id": 66,
+        "first_name": "Анна",
+        "last_name": "Сидорова",
+        "email": "anna.sidorova1@mail.ru",
+        "phone": "+7-911-344-88-67",
+        "city": "Москва",
+        "address": "г. Москва, ул. Мира, д. 42, кв. 203",
+        "registration_date": "2024-10-03"
+    },
+    {
+        "id": 67,
+        "first_name": "Екатерина",
+        "last_name": "Сидорова",
+        "email": "ekaterina.sidorova1@mail.ru",
+        "phone": "+7-977-143-88-87",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Мира, д. 62, кв. 132",
+        "registration_date": "2026-02-23"
+    },
+    {
+        "id": 68,
+        "first_name": "Екатерина",
+        "last_name": "Сидорова",
+        "email": "ekaterina.sidorova1@yandex.ru",
+        "phone": "+7-924-327-92-69",
+        "city": "Москва",
+        "address": "г. Москва, ул. Ленина, д. 133, кв. 224",
+        "registration_date": "2024-11-08"
+    },
+    {
+        "id": 69,
+        "first_name": "Дмитрий",
+        "last_name": "Смирнов",
+        "email": "dmitriy.smirnov@mail.ru",
+        "phone": "+7-987-316-31-91",
+        "city": "Москва",
+        "address": "г. Москва, ул. Гагарина, д. 1, кв. 42",
+        "registration_date": "2025-10-04"
+    },
+    {
+        "id": 70,
+        "first_name": "Анна",
+        "last_name": "Кузнецова",
+        "email": "anna.kuznecova@test.ru",
+        "phone": "+7-990-759-10-81",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Победы, д. 134, кв. 46",
+        "registration_date": "2026-05-10"
+    },
+    {
+        "id": 71,
+        "first_name": "Сергей",
+        "last_name": "Смирнов",
+        "email": "sergey.smirnov1@test.ru",
+        "phone": "+7-973-941-22-20",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Гагарина, д. 5, кв. 44",
+        "registration_date": "2024-10-17"
+    },
+    {
+        "id": 72,
+        "first_name": "Пётр",
+        "last_name": "Смирнов",
+        "email": "petr.smirnov@test.ru",
+        "phone": "+7-975-691-43-38",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Ленина, д. 134, кв. 82",
+        "registration_date": "2025-05-30"
+    },
+    {
+        "id": 73,
+        "first_name": "Алексей",
+        "last_name": "Иванов",
+        "email": "aleksey.ivanov1@test.ru",
+        "phone": "+7-910-562-65-74",
+        "city": "Москва",
+        "address": "г. Москва, ул. Ленина, д. 78, кв. 17",
+        "registration_date": "2024-09-20"
+    },
+    {
+        "id": 74,
+        "first_name": "Анна",
+        "last_name": "Петрова",
+        "email": "anna.petrova@yandex.ru",
+        "phone": "+7-974-767-77-42",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Советская, д. 90, кв. 62",
+        "registration_date": "2023-12-25"
+    },
+    {
+        "id": 75,
+        "first_name": "Сергей",
+        "last_name": "Петров",
+        "email": "sergey.petrov1@yandex.ru",
+        "phone": "+7-939-195-92-85",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Советская, д. 78, кв. 154",
+        "registration_date": "2024-12-07"
+    },
+    {
+        "id": 76,
+        "first_name": "Алексей",
+        "last_name": "Кузнецова",
+        "email": "aleksey.kuznecova@test.ru",
+        "phone": "+7-909-400-64-79",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Гагарина, д. 127, кв. 181",
+        "registration_date": "2025-02-16"
+    },
+    {
+        "id": 77,
+        "first_name": "Иван",
+        "last_name": "Иванова",
+        "email": "ivan.ivanova@yandex.ru",
+        "phone": "+7-996-553-15-73",
+        "city": "Москва",
+        "address": "г. Москва, ул. Мира, д. 89, кв. 257",
+        "registration_date": "2026-01-21"
+    },
+    {
+        "id": 78,
+        "first_name": "Дмитрий",
+        "last_name": "Кузнецов",
+        "email": "dmitriy.kuznecov@yandex.ru",
+        "phone": "+7-958-336-91-37",
+        "city": "Москва",
+        "address": "г. Москва, ул. Мира, д. 6, кв. 15",
+        "registration_date": "2025-03-24"
+    },
+    {
+        "id": 79,
+        "first_name": "Наталья",
+        "last_name": "Иванова",
+        "email": "natalya.ivanova@yandex.ru",
+        "phone": "+7-967-161-56-39",
+        "city": "Казань",
+        "address": "г. Казань, ул. Мира, д. 33, кв. 247",
+        "registration_date": "2025-10-09"
+    },
+    {
+        "id": 80,
+        "first_name": "Пётр",
+        "last_name": "Иванова",
+        "email": "petr.ivanova1@mail.ru",
+        "phone": "+7-940-606-23-63",
+        "city": "Казань",
+        "address": "г. Казань, ул. Победы, д. 144, кв. 187",
+        "registration_date": "2025-07-04"
+    },
+    {
+        "id": 81,
+        "first_name": "Наталья",
+        "last_name": "Петрова",
+        "email": "natalya.petrova1@yandex.ru",
+        "phone": "+7-961-262-41-81",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Пушкина, д. 88, кв. 16",
+        "registration_date": "2024-04-13"
+    },
+    {
+        "id": 82,
+        "first_name": "Пётр",
+        "last_name": "Петрова",
+        "email": "petr.petrova@test.ru",
+        "phone": "+7-950-343-25-22",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Гагарина, д. 117, кв. 172",
+        "registration_date": "2024-05-18"
+    },
+    {
+        "id": 83,
+        "first_name": "Алексей",
+        "last_name": "Кузнецова",
+        "email": "aleksey.kuznecova@example.com",
+        "phone": "+7-949-347-47-78",
+        "city": "Москва",
+        "address": "г. Москва, ул. Пушкина, д. 1, кв. 200",
+        "registration_date": "2023-11-08"
+    },
+    {
+        "id": 84,
+        "first_name": "Анна",
+        "last_name": "Кузнецова",
+        "email": "anna.kuznecova1@test.ru",
+        "phone": "+7-901-491-12-52",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Ленина, д. 77, кв. 76",
+        "registration_date": "2024-10-17"
+    },
+    {
+        "id": 85,
+        "first_name": "Сергей",
+        "last_name": "Иванов",
+        "email": "sergey.ivanov@example.com",
+        "phone": "+7-902-789-46-71",
+        "city": "Москва",
+        "address": "г. Москва, ул. Мира, д. 26, кв. 213",
+        "registration_date": "2023-08-21"
+    },
+    {
+        "id": 86,
+        "first_name": "Иван",
+        "last_name": "Иванова",
+        "email": "ivan.ivanova@mail.ru",
+        "phone": "+7-952-825-14-19",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Победы, д. 52, кв. 138",
+        "registration_date": "2025-05-24"
+    },
+    {
+        "id": 87,
+        "first_name": "Ольга",
+        "last_name": "Смирнов",
+        "email": "olga.smirnov@test.ru",
+        "phone": "+7-937-853-73-71",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Победы, д. 77, кв. 80",
+        "registration_date": "2024-05-20"
+    },
+    {
+        "id": 88,
+        "first_name": "Екатерина",
+        "last_name": "Смирнов",
+        "email": "ekaterina.smirnov@mail.ru",
+        "phone": "+7-973-909-26-36",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Пушкина, д. 29, кв. 195",
+        "registration_date": "2026-06-19"
+    },
+    {
+        "id": 89,
+        "first_name": "Пётр",
+        "last_name": "Смирнов",
+        "email": "petr.smirnov@yandex.ru",
+        "phone": "+7-964-187-44-91",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Советская, д. 80, кв. 93",
+        "registration_date": "2024-02-27"
+    },
+    {
+        "id": 90,
+        "first_name": "Алексей",
+        "last_name": "Сидоров",
+        "email": "aleksey.sidorov@mail.ru",
+        "phone": "+7-918-462-50-18",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Гагарина, д. 136, кв. 35",
+        "registration_date": "2024-06-14"
+    },
+    {
+        "id": 91,
+        "first_name": "Пётр",
+        "last_name": "Иванова",
+        "email": "petr.ivanova@test.ru",
+        "phone": "+7-918-955-31-98",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Победы, д. 27, кв. 141",
+        "registration_date": "2026-04-13"
+    },
+    {
+        "id": 92,
+        "first_name": "Сергей",
+        "last_name": "Иванов",
+        "email": "sergey.ivanov@test.ru",
+        "phone": "+7-905-182-98-21",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Советская, д. 73, кв. 177",
+        "registration_date": "2025-04-14"
+    },
+    {
+        "id": 93,
+        "first_name": "Ольга",
+        "last_name": "Иванова",
+        "email": "olga.ivanova@test.ru",
+        "phone": "+7-987-179-17-13",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Победы, д. 139, кв. 228",
+        "registration_date": "2026-01-06"
+    },
+    {
+        "id": 94,
+        "first_name": "Алексей",
+        "last_name": "Смирнов",
+        "email": "aleksey.smirnov@yandex.ru",
+        "phone": "+7-953-438-93-32",
+        "city": "Вологда",
+        "address": "г. Вологда, ул. Ленина, д. 56, кв. 57",
+        "registration_date": "2024-07-25"
+    },
+    {
+        "id": 95,
+        "first_name": "Алексей",
+        "last_name": "Смирнова",
+        "email": "aleksey.smirnova1@yandex.ru",
+        "phone": "+7-905-171-23-44",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Мира, д. 16, кв. 208",
+        "registration_date": "2025-05-13"
+    },
+    {
+        "id": 96,
+        "first_name": "Ольга",
+        "last_name": "Сидоров",
+        "email": "olga.sidorov@yandex.ru",
+        "phone": "+7-915-557-76-43",
+        "city": "Москва",
+        "address": "г. Москва, ул. Победы, д. 74, кв. 50",
+        "registration_date": "2025-08-21"
+    },
+    {
+        "id": 97,
+        "first_name": "Алексей",
+        "last_name": "Кузнецова",
+        "email": "aleksey.kuznecova@yandex.ru",
+        "phone": "+7-956-887-29-23",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Победы, д. 114, кв. 57",
+        "registration_date": "2023-09-21"
+    },
+    {
+        "id": 98,
+        "first_name": "Наталья",
+        "last_name": "Иванова",
+        "email": "natalya.ivanova@test.ru",
+        "phone": "+7-953-635-68-15",
+        "city": "Москва",
+        "address": "г. Москва, ул. Ленина, д. 128, кв. 148",
+        "registration_date": "2025-10-08"
+    },
+    {
+        "id": 99,
+        "first_name": "Алексей",
+        "last_name": "Петрова",
+        "email": "aleksey.petrova@yandex.ru",
+        "phone": "+7-992-306-52-94",
+        "city": "Ярославль",
+        "address": "г. Ярославль, ул. Мира, д. 121, кв. 165",
+        "registration_date": "2023-07-03"
+    },
+    {
+        "id": 100,
+        "first_name": "Пётр",
+        "last_name": "Смирнова",
+        "email": "petr.smirnova@mail.ru",
+        "phone": "+7-916-317-63-51",
+        "city": "Санкт-Петербург",
+        "address": "г. Санкт-Петербург, ул. Мира, д. 119, кв. 267",
+        "registration_date": "2025-06-04"
+    }
+]
